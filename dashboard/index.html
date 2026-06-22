@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Smart Traffic Controller
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>
+🚦 SMART TRAFFIC CONTROL CENTER
+</h1>
+
+<div class="card">
+
+<h2 id="state">
+STATE S0
+</h2>
+
+<p>
+
+Countdown:
+<span id="count">
+10
+</span>
+
+</p>
+
+</div>
+
+
+<div class="signal">
+
+<div>
+
+North–South
+
+<div
+id="ns"
+class="light green">
+</div>
+
+</div>
+
+
+<div>
+
+East–West
+
+<div
+id="ew"
+class="light red">
+</div>
+
+</div>
+
+</div>
+
+
+<button onclick="pedestrian()">
+
+🚶 Pedestrian
+
+</button>
+
+
+<button onclick="emergency()">
+
+🚑 Emergency
+
+</button>
+
+
+<div
+class="log"
+id="log">
+
+</div>
+
+</div>
+
+<script src="script.js">
+
+</script>
+
+</body>
+
+</html>
